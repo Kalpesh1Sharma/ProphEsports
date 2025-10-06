@@ -76,7 +76,7 @@ ProphEsports/
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/Kalpesh1Sharma/ProphEsports
+    git clone https://github.com/yourusername/ProphEsports
     cd ProphEsports
     ```
 2.  **Create and activate a virtual environment (recommended):**
